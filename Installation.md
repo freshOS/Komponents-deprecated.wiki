@@ -1,5 +1,3 @@
-For the time being Carthage is the preferred way to install Komponents.
-
 [Carthage](#carthage)  
 [Manually](#manually)  
 [Cocoapods](#cocoapods)  
