@@ -2,10 +2,10 @@
 
 For the time being Carthage is the preferred way to install Komponents.
 
-[Carthage](#Carthage)  
-[Manually](#Manually)  
-[Cocoapods](#Cocoapods)  
-[Swift Package Manager](#Swift-Package-Manager)  
+[Carthage](#carthage)  
+[Manually](#manually)  
+[Cocoapods](#cocoapods)  
+[Swift Package Manager](#swift-package-manager)  
 
 
 ## Carthage
