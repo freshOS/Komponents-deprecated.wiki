@@ -1,5 +1,3 @@
-Enabling Hot reload is a piece of cake.
-
 ## Is this real life?
 
 No this is not some kind of voodoo magic trick :)  
@@ -15,10 +13,12 @@ This enables us to develop screens super fast, and what you see is what you get 
 - Launch it, you should see a blue icon in the top-right corner of your mac's status bar.
 
 ## Enable Hot Reload
+
+Enabling Hot reload is a piece of cake.
+
 - Open Xcode, Run the app in the simulator. 
 - Click on the injection plugin and select `Inject Source`
 - Also enable `File Watcher` so that saving the file triggers injection.
 
 Open the file of the component on screen and modify it, save it and it will rerender :)💉🎉💪
-
 
