@@ -63,4 +63,4 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 }
 ```
 
-Congratulations! You just presented your first component on screen !
+Congratulations! You just presented your first component on screen  🎉!
