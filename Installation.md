@@ -37,16 +37,35 @@ There are multiple options for installing Carthage
 
 There you go!
 
+# CocoaPods
+
+[CocoaPods](http://cocoapods.org) is a dependency manager for Cocoa projects. You can get it with the following command:
+
+```bash
+$ gem install cocoapods
+```
+
+To link `Komponents` into your Xcode project using CocoaPods, add this in your `Podfile`:
+
+
+```ruby
+target 'MyAppTarget' # Replace with your target's name
+pod 'Komponents'
+use_frameworks!
+```
+
+Then, run the following command:
+
+```bash
+$ pod install
+```
+Open the project via the `myProject.xcworkspace` and you're good to go!
+
 
 # Manually
 - Clone or download the repository
 - Copy and paste all the `.swift` files from the `Source` folder in your Xcode Project
 - Link Stevia, which you can find installation steps : [here]( https://github.com/freshOS/Stevia#installation)
-
-
-
-# Cocoapods
-Coming soon
 
 # Swift Package Manager
 In your `Package.swift` file, add the following dependency :
@@ -55,3 +74,6 @@ dependencies: [
     .Package(url: "https://github.com/freshOS/Komponents.git")
 ]
 ```
+
+
+
