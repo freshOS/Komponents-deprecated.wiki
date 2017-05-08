@@ -51,4 +51,9 @@ There you go!
 Coming soon
 
 ## Swift Package Manager
-Coming Soon
+In your `Package.swift` file, add the following dependency :
+```swift
+dependencies: [
+    .Package(url: "https://github.com/freshOS/Komponents.git")
+]
+```
