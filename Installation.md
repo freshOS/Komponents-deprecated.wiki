@@ -1,5 +1,3 @@
-# Installation
-
 For the time being Carthage is the preferred way to install Komponents.
 
 [Carthage](#carthage)  
@@ -8,10 +6,10 @@ For the time being Carthage is the preferred way to install Komponents.
 [Swift Package Manager](#swift-package-manager)  
 
 
-## Carthage
+# Carthage
 
 
-#### Not using Carthage yet ?
+## Not using Carthage yet ?
 
 *This is an excerpt from the Carthage documentation :*
 
@@ -22,7 +20,7 @@ There are multiple options for installing Carthage
 * **Homebrew:** You can use [Homebrew](http://brew.sh) and install the `carthage` tool on your system simply by running `brew update` and `brew install carthage`. (note: if you previously installed the binary version of Carthage, you should delete `/Library/Frameworks/CarthageKit.framework`).
 
 
-#### Carthage already installed
+## Carthage already installed
 
 - Create a `Cartfile` file at the root of your project folder.
 
@@ -40,17 +38,17 @@ There are multiple options for installing Carthage
 There you go!
 
 
-## Manually
+# Manually
 - Clone or download the repository
 - Copy and paste all the `.swift` files from the `Source` folder in your Xcode Project
 - Link Stevia, which you can find installation steps : [here]( https://github.com/freshOS/Stevia#installation)
 
 
 
-## Cocoapods
+# Cocoapods
 Coming soon
 
-## Swift Package Manager
+# Swift Package Manager
 In your `Package.swift` file, add the following dependency :
 ```swift
 dependencies: [
