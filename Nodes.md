@@ -21,7 +21,7 @@ Here is the complete list of provided nodes :
 `Switch`  
 `ProgressView`
 
-### Left to implement (coming soon)
+## Left to implement (coming soon)
 SegmentedControl
 Stepper
 TableView
