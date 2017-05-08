@@ -1,4 +1,4 @@
-## Nodes
+## Nodes Provided
 
 The idea is that you will compose your own components out of the default nodes provided.
 
