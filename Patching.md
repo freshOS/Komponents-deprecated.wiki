@@ -10,16 +10,10 @@ Patching is going to rerender the component in a background thread, compare the 
 
 Patching is still experimental but can only get better with time!
 
-You can opt-in by implementing `enablePatching()` in your component :
+You can opt-out by implementing `forceRerender()` in your component :
 
 ```swift    
-func enablePatching() -> Bool {
+func forceRerender() -> Bool {
   return true
 }
 ```
-
-### Supported patched properties
-View: `backgroundColor`, `isHidden`, `alpha`  
-Label: `text`, `textColor`  
-Image: `image`  
-Button: `title`(state normal), `backgroundImage` (state normal), `isEnabled`
